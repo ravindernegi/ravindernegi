@@ -57,6 +57,7 @@ With 15+ years of software engineering experience, I enjoy solving architecture,
 * GitHub Copilot
   
 ### Currently Exploring
+* RAG | AGENTIC AI | LangChain
 * Infrastructure as Code (Terraform)
 * Kubernetes
 * AWS Architecture Patterns
