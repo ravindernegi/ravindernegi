@@ -1,6 +1,6 @@
 # Hi 👋 I'm Ravinder Singh
 
-**Tech Lead | Senior Software Engineer | Backend & Cloud Engineering | Applied AI**
+**Tech Lead | Applied AI & Backend Engineering | System Design | Python • TypeScript • Node.js • AWS | LLMs • RAG • AI Agents**
 
 I'm a software engineer and technical lead with **15+ years of experience** designing, building, and scaling enterprise software, backend systems, and cloud-native applications.
 
