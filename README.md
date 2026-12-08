@@ -1,132 +1,55 @@
 # Hi 👋 I'm Ravinder Singh
 
-**Tech Lead | Applied AI & Backend Engineering | System Design | Python • TypeScript • Node.js • AWS | LLMs • RAG • AI Agents**
+**AI Solution Architect · Applied AI & Agentic Automation Lead · AWS Cloud · Ex-Coforge**
 
-I'm a software engineer and technical lead with **15+ years of experience** designing, building, and scaling enterprise software, backend systems, and cloud-native applications.
-
-My core expertise is in **backend engineering, system design, APIs, scalability, performance, cloud architecture, and technical leadership**.
-
-I'm now applying that engineering foundation to **Applied AI**, building production-oriented applications with LLMs, RAG, semantic search, AI agents, and modern AI application architectures.
+I am an **AI Solution Architect** and engineering leader backed by **18+ years of software engineering, system design, and AWS cloud experience**. Today, I apply that foundation to designing **cost-efficient, production-ready AI systems**—building **AI agents, workflow automation, Hybrid RAG pipelines, and MCP integrations** that solve real business bottlenecks without overspending on tokens or cloud compute.
 
 ---
 
-## 🚀 Current Focus
+### 🏗️ Reference Architecture Focus
 
-- **Applied AI & GenAI** — LLM applications, RAG, semantic search, embeddings, AI agents, and tool calling
-- **Backend Engineering** — Node.js, TypeScript, Python, FastAPI, REST APIs, and GraphQL
-- **Cloud Engineering** — AWS, serverless, and cloud-native architectures
-- **System Design** — scalable APIs, distributed systems, performance, and reliability
-- **Data & Databases** — PostgreSQL, MySQL, MongoDB, DynamoDB, and vector search
-- **Production Engineering** — Docker, CI/CD, observability, and automation
-- **AI Engineering** — building, evaluating, deploying, and integrating AI capabilities into real-world applications
-
----
-
-## 💻 Tech Stack
-
-### Languages
-
-- TypeScript
-- JavaScript
-- Python
-
-### Backend
-
-- Node.js
-- NestJS
-- FastAPI
-- REST APIs
-- GraphQL
-- Authentication & Authorization
-
-### Applied AI
-
-- LLM Applications
-- RAG
-- Embeddings & Semantic Search
-- AI Agents
-- Tool Calling
-- Agentic Workflows
-- LangChain
-- LangGraph
-- AI Application Architecture
-
-### Databases
-
-- PostgreSQL
-- MySQL
-- MongoDB
-- DynamoDB
-- Vector Search
-
-### Cloud & Infrastructure
-
-- AWS
-- Docker
-- GitHub Actions
-- CI/CD
-- Linux
-- Nginx
-- Cloud-native Application Development
-
-### Frontend
-
-- React
-- Next.js
-- Redux
-- React Query
-
-### Architecture & Engineering
-
-- System Design
-- API Design
-- Distributed Systems
-- Scalability
-- Performance Optimization
-- Solution Architecture
-- Technical Leadership
+```text
+Business Channels (Web, WhatsApp, Support Desk, Enterprise APIs)
+        │
+        ▼
+API Gateway, Auth & Rate Limiting (IAM / RBAC)
+        │
+        ├──────────────► Semantic Cache (Redis) ──► Instant Low-Cost Response
+        │
+        ▼
+AI Agent Orchestration & State Graph (LangGraph / MCP Tools)
+        │
+        ├──► Hybrid Retrieval (PostgreSQL pgvector + BM25)
+        ├──► Smart Model Router (Small Fast Models vs. Frontier LLMs)
+        └──► PII Redaction & Human-in-the-Loop Guardrails
+                              │
+                              ▼
+             AWS Bedrock / ECS / Lambda / VPC
+                              │
+                              ▼
+       Token Spend Tracking, Automated Evals & Observability
+```
 
 ---
 
-## 🧠 AI Engineering Direction
+### 🚀 Core Architectural Pillars
 
-I'm particularly interested in the intersection of:
-
-**Software Engineering + Cloud + AI**
-
-My goal is to build AI-powered systems that go beyond prototypes and are designed for **reliability, scalability, observability, evaluation, security, and production use**.
-
-Areas I'm actively building with:
-
-- RAG pipelines
-- AI agents and agentic workflows
-- LLM tool calling
-- AI evaluation
-- Semantic and hybrid search
-- AI application APIs
-- AI + cloud architectures
-- AI-powered developer and business workflows
+* **AI Agent Building & Workflow Automation:** Designing deterministic multi-step AI agents (**LangGraph**), **Model Context Protocol (MCP)** tool integrations, and Human-in-the-Loop (HITL) approvals to automate customer support and business operations.
+* **Hybrid RAG & Knowledge Grounding:** Combining keyword search (BM25), vector embeddings (`pgvector`), metadata filtering, and SQL queries for accurate, low-hallucination enterprise retrieval.
+* **Cost-Efficient AI Architecture:** Keeping production AI affordable at scale using **Redis semantic caching**, prompt prefix caching, lean retrieval, and **smart model routing** to cut token spend and latency.
+* **AWS Cloud & Enterprise Integration:** Architecting secure, observable deployments on **AWS (Bedrock, Lambda, ECS, API Gateway, SQS, CloudWatch)** using **Python (FastAPI)**, **TypeScript/Node.js**, and **PostgreSQL**.
 
 ---
 
-## ☁️ Infrastructure & Platform Engineering
+### 📌 Active Reference Implementations & POCs
 
-I'm also deepening my expertise in:
-
-- Terraform
-- Kubernetes
-- AWS architecture patterns
-- Observability
-- Platform Engineering
-- Cloud infrastructure automation
+* **Autonomous Support & Workflow Automation Agent:** Multi-step support and operations agent built with bounded state graphs, MCP database/API tools, and human-in-the-loop approval gates.
+* **Cost-Efficient Hybrid RAG Engine:** Production-ready Q&A and ticket deflection architecture combining PostgreSQL (`pgvector` + full-text search), Redis semantic caching, and smart model routing.
 
 ---
 
-## 🌐 Connect
+### 🌐 Connect & Learn in Public
 
-- 🌍 Website: [ravindernegi.com](https://ravindernegi.com)
-- ▶️ YouTube: [AI Shift with Ravinder](https://www.youtube.com/@AIShiftWithRavinder)
-
----
-
-I enjoy **learning in public, sharing knowledge, mentoring engineers, and building production-quality software**.
+* 🌍 **Website & Architecture:** [ravindernegi.com](https://ravindernegi.com)
+* 💼 **LinkedIn:** [linkedin.com/in/ravinder-negi](https://www.linkedin.com/in/ravinder-negi/)
+* ▶️ **YouTube:** [AI Shift with Ravinder (@AIShiftWithRavinder)](https://www.youtube.com/@AIShiftWithRavinder) — *Practical AI architecture breakdowns, agentic automation, and cost-optimization strategies.*
